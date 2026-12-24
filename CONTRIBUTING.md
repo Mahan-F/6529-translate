@@ -158,15 +158,49 @@ node --test
 To see the source, current translation, context, glossary and brief together,
 run `node tools/brief.mjs pt-BR artwork-share`. Replace the locale and
 catalog as needed. The default catalog is `header-search`. For large
-catalogs, narrow the output to one ID locally.
+catalogs, use `--prefix` to select one screen or message.
 
 ```sh
-node --input-type=module -e "import {makeBrief} from './tools/brief.mjs'; const b = makeBrief('ja-JP', 'sitewide'); const id = 'about.contents.currentItemAriaLabel'; console.log(id, b.source[id], b.current[id])"
+node tools/brief.mjs tr-TR sitewide --prefix chainIdentity.session.
 ```
+
+The prefix matches the start of each message ID, including capitalization.
+End it with a dot to stay within one group. The result keeps the brief,
+the glossary and any screen notes that cover the selected messages.
+A prefix with no matches is an error.
+
+For UK English, a filtered brief adds `origin`. An `explicit` message has
+its own entry in `en-GB.json`, even if it matches US English. An `inherited`
+message uses the US wording shown in `source`. While the UK status of artwork
+or page sharing is `inherited`, its file is a full copy of US English, so
+every message there is `inherited`.
 
 Review the diff and stage only the files you changed. Use `git commit -s`
 to sign off your own commit, push your branch to your fork and open a pull
 request. State which checks you ran.
+
+### Look for meaning errors
+
+Validation can't tell whether a translation says the right thing. To list
+messages worth a second look, run:
+
+```sh
+node tools/lint.mjs --locale pt-BR
+```
+
+It looks for the text of another message, a lost sentence, English left in
+place, two controls with one name, an instruction that calls a button
+something else, stray letters and open brackets. It compares every locale
+to learn what is usual, so a run takes one to five minutes and about 2 GB
+of memory.
+`--catalog`, `--rule` and `--prefix` narrow the list. `--all` adds rules that
+are wrong more often than right. `--help` describes each rule.
+
+Every hit is a question. An AI that read one full run judged about one hit in
+six fine as it is, often a synonym or a borrowed word. No speaker checked
+that, so look at the screen and the language before changing anything. The tool misses a lost "not", a single dropped word and poor
+grammar. An empty list is not a review. If a hit could mislead someone about
+a payment, a signature or a permission, follow [SECURITY.md](SECURITY.md).
 
 ## How review works
 
