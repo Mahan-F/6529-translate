@@ -1,0 +1,288 @@
+{
+  "locale": "pt-BR",
+  "sourceLocale": "en-US",
+  "status": "prototype",
+  "license": "CC0-1.0",
+  "senses": [
+    {
+      "id": "wave",
+      "label": "Wave (community space)",
+      "glossaryTerm": "Wave",
+      "sourceForms": [
+        "Wave",
+        "Waves"
+      ],
+      "meaning": "A named community space on 6529 where people talk, share posts and vote.",
+      "decision": "keep",
+      "targetForms": [
+        "Wave",
+        "Waves"
+      ],
+      "guidance": "Keep the capital W and feminine agreement: a Wave, nesta Wave, as Waves. Do not translate the product name as onda. Use Wave even when the English source is lowercase.",
+      "contrastWith": [
+        "wave-drop"
+      ],
+      "catalogIds": [
+        "sitewide/navigation.waves.discover",
+        "sitewide/join6529.focus.waves.body",
+        "sitewide/waves.create.overview.type",
+        "header-search/headerSearch.mode.wave",
+        "sitewide/waves.mobile.profileFeed.subtitle"
+      ],
+      "example": {
+        "source": "Lia opened a Wave called Faróis de Papel so her neighbours could plan a zine.",
+        "target": "Lia abriu uma Wave chamada Faróis de Papel para a vizinhança planejar um zine."
+      },
+      "exceptions": [],
+      "firstTimeReader": {
+        "control": "sitewide/navigation.waves.discover",
+        "reading": "Descobrir is clear. Wave could be a sea wave, an audio wave or a trend, so the destination is a guess.",
+        "actual": "The label points to community spaces that the reader can explore.",
+        "recommendation": "Keep Wave in English because it is a product name. Explain it once as a community space where the reader first meets it. Translating it as onda would add a wrong image and hide the name used elsewhere."
+      }
+    },
+    {
+      "id": "wave-drop",
+      "label": "Wave Drop (post in a Wave)",
+      "glossaryTerm": "Drop",
+      "sourceForms": [
+        "Drop",
+        "Drops",
+        "to drop"
+      ],
+      "meaning": "A post shared in a Wave, or the action of sharing one.",
+      "decision": "translate",
+      "targetForms": [
+        "postagem",
+        "postagens",
+        "postar"
+      ],
+      "guidance": "In pt-BR use postagem for the noun and postar for the action, even where the general glossary keeps Drop. Keep publicar for releases, records, sites and other social networks.",
+      "contrastWith": [
+        "file-drop",
+        "nft-release",
+        "drop-forge"
+      ],
+      "catalogIds": [
+        "sitewide/waves.submissionButtonLabel.defaultDrop",
+        "sitewide/waveFeedback.access.drop",
+        "sitewide/waves.dropControls.dropActions.openDropLabel",
+        "sitewide/profileCuration.quickPost.defaultTitle",
+        "sitewide/waves.mobile.profileFeed.subtitle"
+      ],
+      "example": {
+        "source": "Caio dropped a sketch in the Wave, and his Drop got three replies.",
+        "target": "Caio postou um esboço na Wave, e a postagem dele recebeu três respostas."
+      },
+      "exceptions": [
+        {
+          "rule": "An ID prefix does not decide the sense. This label belongs to the Drop Forge messages but names a post, so it uses postagem.",
+          "catalogIds": [
+            "sitewide/dropForge.craft.actionGoToDrop"
+          ]
+        }
+      ],
+      "firstTimeReader": {
+        "control": "sitewide/waves.submissionButtonLabel.defaultDrop",
+        "reading": "Postar says that activating the button shares something with other people. Had the button said Drop, the reader could expect a file area, an NFT release or even a discarded draft.",
+        "actual": "The button submits a post to the Wave.",
+        "recommendation": "Translate. Postar and postagem are everyday words that name the action and its result."
+      }
+    },
+    {
+      "id": "file-drop",
+      "label": "dropping a file (upload gesture)",
+      "glossaryTerm": null,
+      "sourceForms": [
+        "drop",
+        "drag and drop"
+      ],
+      "meaning": "Letting go of a dragged file over an upload area to select it.",
+      "decision": "translate",
+      "targetForms": [
+        "soltar",
+        "solte",
+        "arrastar e soltar",
+        "arraste e solte"
+      ],
+      "guidance": "Use soltar for letting go and arrastar for dragging. Name the file or the area. Never use Drop, postar or postagem for the gesture. Keep any click alternative in the source.",
+      "contrastWith": [
+        "wave-drop",
+        "nft-release"
+      ],
+      "catalogIds": [
+        "sitewide/drop.upload.dropHere",
+        "sitewide/mappingTools.dropFile",
+        "sitewide/waves.artSubmission.upload.dragDrop",
+        "sitewide/waves.create.groups.inlineIdentities.sources.csv.dropLabel"
+      ],
+      "example": {
+        "source": "Drop lighthouse.png onto the dotted box, then wait for the preview.",
+        "target": "Solte lighthouse.png na área pontilhada e aguarde a prévia."
+      },
+      "exceptions": [
+        {
+          "rule": "Keyboard reordering also uses soltar, but it moves an item in a list and uploads nothing.",
+          "catalogIds": [
+            "sitewide/e2ee.list.pinDragInstructions",
+            "sitewide/waves.sidebar.dragInstructions"
+          ]
+        },
+        {
+          "rule": "A message about files can still use the post sense. Here a drop is the post that holds the files, so it is a postagem.",
+          "catalogIds": [
+            "sitewide/drop.upload.fileLimit"
+          ]
+        }
+      ],
+      "firstTimeReader": {
+        "control": "sitewide/drop.upload.dropHere",
+        "reading": "Solte os arquivos aqui tells the reader to release files over this area. It does not suggest that anything has been posted.",
+        "actual": "The area accepts dragged files as attachments. Sharing the post is a separate action.",
+        "recommendation": "Translate. This is an ordinary gesture, and leaving Drop in English would suggest a product feature."
+      }
+    },
+    {
+      "id": "nft-release",
+      "label": "Drop (NFT release)",
+      "glossaryTerm": "Drop",
+      "sourceForms": [
+        "Drop",
+        "Drops",
+        "to drop"
+      ],
+      "meaning": "The release of a Meme Card or another NFT collection.",
+      "decision": "keep",
+      "targetForms": [
+        "Drop",
+        "Drops"
+      ],
+      "guidance": "Keep Drop with a capital D and masculine agreement: o Drop, próximos Drops. Capitalize it even when the English source is lowercase. Never use postagem for a release.",
+      "contrastWith": [
+        "wave-drop",
+        "drop-forge",
+        "mint"
+      ],
+      "catalogIds": [
+        "sitewide/latestDrop.nextDrop",
+        "sitewide/home.nowMinting.status.finalized",
+        "sitewide/join6529.action.subscribeToDrops",
+        "sitewide/subscriptions.coverage.covered.description"
+      ],
+      "example": {
+        "source": "The next Drop, a fictional card called Tin Moon, opens on Thursday with a supply of 120.",
+        "target": "O próximo Drop, um card fictício chamado Tin Moon, abre na quinta-feira com tiragem de 120."
+      },
+      "exceptions": [
+        {
+          "rule": "When the English verb means that an artist released a card, use publicar. The noun Drop does not give Portuguese a natural verb, and postar would mean a Wave post.",
+          "catalogIds": [
+            "sitewide/about.apply.previouslyDroppedMemeCard",
+            "sitewide/waves.resultsPanel.faq.previouslyDropped"
+          ]
+        }
+      ],
+      "firstTimeReader": {
+        "control": "sitewide/latestDrop.nextDrop",
+        "reading": "Someone who follows sneaker or music launches will expect a release. Someone who does not may only understand that something comes next.",
+        "actual": "The label introduces the next card release. It is not a post in a Wave.",
+        "recommendation": "Keep Drop in English and put a card name, date or collection nearby. With posts called postagens, Drop is free to mean a release."
+      }
+    },
+    {
+      "id": "drop-forge",
+      "label": "Drop Forge (product name)",
+      "glossaryTerm": "Drop",
+      "sourceForms": [
+        "Drop Forge"
+      ],
+      "meaning": "The 6529 tool for preparing and launching card releases.",
+      "decision": "keep",
+      "targetForms": [
+        "Drop Forge"
+      ],
+      "guidance": "Keep both words, in this order, with both capitals. Use masculine agreement: no Drop Forge. Translate the words around the name.",
+      "contrastWith": [
+        "wave-drop",
+        "nft-release"
+      ],
+      "catalogIds": [
+        "sitewide/dropForge.craft.backToDropForgeLink",
+        "sitewide/interface.headerCraft",
+        "sitewide/interface.headerLaunch",
+        "sitewide/memes.collaborations.final"
+      ],
+      "example": {
+        "source": "Nina checked the card's credits in Drop Forge the day before launch.",
+        "target": "Nina conferiu os créditos do card no Drop Forge na véspera do lançamento."
+      },
+      "exceptions": [],
+      "firstTimeReader": {
+        "control": "sitewide/dropForge.craft.backToDropForgeLink",
+        "reading": "The capitals and Voltar ao suggest a named place in the app. The name alone does not say what happens there.",
+        "actual": "The link returns to the tool where cards are prepared and launched.",
+        "recommendation": "Keep the full name in English so that it matches the page title. Explain the tool nearby if needed, without translating Forge."
+      }
+    },
+    {
+      "id": "mint",
+      "label": "to mint (issue a token on-chain)",
+      "glossaryTerm": "Mint",
+      "sourceForms": [
+        "mint",
+        "mints",
+        "minted",
+        "minting"
+      ],
+      "meaning": "To issue an NFT or another token on-chain. Making the artwork is a separate act.",
+      "decision": "translate",
+      "targetForms": [
+        "emitir",
+        "emissão",
+        "emitido",
+        "emitida"
+      ],
+      "guidance": "Use emitir for the verb and emissão for the event. Do not write mintar, cunhar or criar. Keep criar for making the artwork.",
+      "contrastWith": [
+        "nft-release"
+      ],
+      "catalogIds": [
+        "sitewide/latestDrop.mint",
+        "sitewide/about.minting.start.title",
+        "sitewide/about.minting.start.regular.action",
+        "sitewide/nextgenActions.countHint"
+      ],
+      "example": {
+        "source": "Rui finished the drawing on Monday and minted two editions of it on Thursday.",
+        "target": "Rui terminou o desenho na segunda-feira e emitiu duas unidades dele na quinta-feira."
+      },
+      "exceptions": [
+        {
+          "rule": "SEIZED! is a fixed success label. Keep it in English.",
+          "catalogIds": [
+            "sitewide/theMemes.mint.transaction.success"
+          ]
+        },
+        {
+          "rule": "Mint can be part of a name. Linux Mint is an operating system and Mint Watch is a feature name.",
+          "catalogIds": [
+            "sitewide/validator.guide.systems",
+            "sitewide/dropForge.settings.helpWatchLabel"
+          ]
+        },
+        {
+          "rule": "Making a work is not the same as minting it. Use criar for the creative act.",
+          "catalogIds": [
+            "sitewide/streamSepolia.create.intro"
+          ]
+        }
+      ],
+      "firstTimeReader": {
+        "control": "sitewide/latestDrop.mint",
+        "reading": "Emitir is a familiar verb for issuing a ticket, an invoice or a document. A newcomer understands that something is issued, but may not know that it is a token on a blockchain.",
+        "actual": "The label is for minting the card shown, which issues a token on-chain. It does not create the artwork.",
+        "recommendation": "Translate. Emitir is clearer than mintar and does not claim that the reader made the art. Name the card or token nearby, and leave cost and wallet details to the full messages."
+      }
+    }
+  ]
+}
