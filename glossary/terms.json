@@ -17,7 +17,7 @@
   },
   "Mint": {
     "meaning": "To create an NFT or token on-chain, or the event in which a collection's editions are created and sold.",
-    "guidance": "Use the target language's term for issuing a token, not a transliteration of mint. Use the same word for the verb and the event, and keep it distinct from creating an artwork. In Brazilian Portuguese, use emitir and emissão."
+    "guidance": "Use the target language's term for issuing a token, not a transliteration of mint. Use the same word for the verb and the event, and keep it distinct from creating an artwork. In Brazilian Portuguese, use emitir and emissão. In Persian, use the established NFT term مینت for minting. Keep ضرب for multiplication."
   },
   "Meme Card": {
     "meaning": "An NFT in The Memes collection.",
