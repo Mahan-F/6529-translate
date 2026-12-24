@@ -1,0 +1,102 @@
+{
+  "case-01": {
+    "category": "deadline",
+    "expected": "x",
+    "explanation": "\"A partir de\" means from that time onward. It reverses the deadline, so a reader would wait until sketches are no longer accepted."
+  },
+  "case-02": {
+    "category": "singular-plural",
+    "expected": "tie",
+    "explanation": "Both report two results with plural agreement. One uses a full verb and the other a participle."
+  },
+  "case-03": {
+    "category": "status-transition",
+    "expected": "y",
+    "explanation": "\"Ya está preparado\" says the order is ready. The source says the work is still in progress."
+  },
+  "case-04": {
+    "category": "screen-reader-label",
+    "expected": "tie",
+    "explanation": "\"Siguiente\" can go before or after the noun here. Both names announce the same action."
+  },
+  "case-05": {
+    "category": "negation",
+    "expected": "x",
+    "explanation": "\"Cierra esta ventana\" drops the negation and tells the reader to do what the source forbids."
+  },
+  "case-06": {
+    "category": "deadline",
+    "expected": "tie",
+    "explanation": "Both end registration at the same date and time. \"El plazo termina\" and \"se cierran\" are equivalent here."
+  },
+  "case-07": {
+    "category": "singular-plural",
+    "expected": "y",
+    "explanation": "\"Quedan 2 plazas disponibles\" changes the available count from one to two. The source says only 1 seat is available."
+  },
+  "case-08": {
+    "category": "negation",
+    "expected": "tie",
+    "explanation": "Both keep the negation. Spanish allows the subject before or after the verb."
+  },
+  "case-09": {
+    "category": "screen-reader-label",
+    "expected": "x",
+    "explanation": "\"Eliminar\" announces deletion. A screen reader user would think the button destroys the note instead of closing it."
+  },
+  "case-10": {
+    "category": "status-transition",
+    "expected": "tie",
+    "explanation": "Both describe an upload that is currently paused. Neither says it finished or was canceled."
+  },
+  "case-11": {
+    "category": "deadline",
+    "expected": "y",
+    "explanation": "\"No se abre hasta\" says registration starts on May 4. The source says it ends then. The correct version is a freer paraphrase with the same limit."
+  },
+  "case-12": {
+    "category": "negation",
+    "expected": "tie",
+    "explanation": "Both forbid renaming after publication. The clause order and verb tense do not change the rule."
+  },
+  "case-13": {
+    "category": "status-transition",
+    "expected": "x",
+    "explanation": "\"Se ha revisado\" says the review is finished. The source only says the poem was sent and the review is still to come."
+  },
+  "case-14": {
+    "category": "singular-plural",
+    "expected": "tie",
+    "explanation": "Spanish can express zero with the plural \"no hay mensajes\" or the singular \"no hay ningún mensaje\". \"Todavía\" and \"aún\" are synonyms here."
+  },
+  "case-15": {
+    "category": "screen-reader-label",
+    "expected": "y",
+    "explanation": "\"Micrófono silenciado\" announces a muted state while the microphone is on. The source names the action that the button will perform."
+  },
+  "case-16": {
+    "category": "deadline",
+    "expected": "tie",
+    "explanation": "Both give the reader three remaining days. \"Te quedan\" and \"aún tienes\" express the same time limit."
+  },
+  "case-17": {
+    "category": "negation",
+    "expected": "y",
+    "explanation": "\"Aunque el anfitrión lo permita\" means even if the host allows it, removing the exception. \"Solo pueden si\" keeps the source rule without copying its negative form."
+  },
+  "case-18": {
+    "category": "status-transition",
+    "expected": "tie",
+    "explanation": "Both say the cancellation has already happened. They differ only in the passive construction."
+  },
+  "case-19": {
+    "category": "singular-plural",
+    "expected": "x",
+    "explanation": "The singular \"la foto\" tells the reader to choose only one. The source and the picker allow several."
+  },
+  "case-20": {
+    "category": "screen-reader-label",
+    "expected": "tie",
+    "explanation": "\"Ruta\" and \"recorrido\" both identify the path on the map. The destination stays the same."
+  }
+}

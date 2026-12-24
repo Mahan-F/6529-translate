@@ -1,0 +1,186 @@
+{
+  "source": "en-US",
+  "target": "es-ES",
+  "cases": [
+    {
+      "id": "case-01",
+      "context": "Notice on a drawing club page.",
+      "source": "Submit your sketch before 18:00 UTC on Friday.",
+      "candidates": {
+        "x": "Envía tu boceto antes de las 18:00 UTC del viernes.",
+        "y": "Envía tu boceto a partir de las 18:00 UTC del viernes."
+      }
+    },
+    {
+      "id": "case-02",
+      "context": "Result count above a postcard gallery.",
+      "source": "2 postcards found",
+      "candidates": {
+        "x": "Se han encontrado 2 postales",
+        "y": "2 postales encontradas"
+      }
+    },
+    {
+      "id": "case-03",
+      "context": "Status line on a bakery order page.",
+      "source": "Your order is being prepared.",
+      "candidates": {
+        "x": "Tu pedido ya está preparado.",
+        "y": "Tu pedido se está preparando."
+      }
+    },
+    {
+      "id": "case-04",
+      "context": "Accessible name of an arrow button in a photo viewer.",
+      "source": "Go to the next photo",
+      "candidates": {
+        "x": "Ir a la foto siguiente",
+        "y": "Ir a la siguiente foto"
+      }
+    },
+    {
+      "id": "case-05",
+      "context": "Message shown over a trail map.",
+      "source": "Do not close this window while the map is loading.",
+      "candidates": {
+        "x": "No cierres esta ventana mientras se carga el mapa.",
+        "y": "Cierra esta ventana mientras se carga el mapa."
+      }
+    },
+    {
+      "id": "case-06",
+      "context": "Notice on a pottery class page.",
+      "source": "Registration closes on June 12 at 12:00 UTC.",
+      "candidates": {
+        "x": "El plazo de inscripción termina el 12 de junio a las 12:00 UTC.",
+        "y": "Las inscripciones se cierran el 12 de junio a las 12:00 UTC."
+      }
+    },
+    {
+      "id": "case-07",
+      "context": "Availability line for a pottery class with one free seat.",
+      "source": "1 seat is available for the class.",
+      "candidates": {
+        "x": "Quedan 2 plazas disponibles para la clase.",
+        "y": "Queda 1 plaza disponible para la clase."
+      }
+    },
+    {
+      "id": "case-08",
+      "context": "Status line in a story editor.",
+      "source": "Your draft has not been shared.",
+      "candidates": {
+        "x": "Tu borrador no se ha compartido.",
+        "y": "No se ha compartido tu borrador."
+      }
+    },
+    {
+      "id": "case-09",
+      "context": "Accessible name of an icon button on an open note.",
+      "source": "Close note",
+      "candidates": {
+        "x": "Cerrar nota",
+        "y": "Eliminar nota"
+      }
+    },
+    {
+      "id": "case-10",
+      "context": "Status line in a photo uploader.",
+      "source": "The upload is paused.",
+      "candidates": {
+        "x": "La subida está en pausa.",
+        "y": "La subida está pausada."
+      }
+    },
+    {
+      "id": "case-11",
+      "context": "Notice on a community garden page.",
+      "source": "Registration stays open until May 4.",
+      "candidates": {
+        "x": "La inscripción no se abre hasta el 4 de mayo.",
+        "y": "Puedes inscribirte hasta el 4 de mayo."
+      }
+    },
+    {
+      "id": "case-12",
+      "context": "Help text for a photo album.",
+      "source": "You cannot rename the album after you publish it.",
+      "candidates": {
+        "x": "No puedes cambiar el nombre del álbum después de publicarlo.",
+        "y": "Una vez publicado el álbum, no podrás cambiarle el nombre."
+      }
+    },
+    {
+      "id": "case-13",
+      "context": "Confirmation after an author sends a poem to a magazine.",
+      "source": "Your poem was submitted for review.",
+      "candidates": {
+        "x": "Tu poema se ha enviado para su revisión.",
+        "y": "Tu poema se ha revisado y enviado."
+      }
+    },
+    {
+      "id": "case-14",
+      "context": "Empty state in a book club inbox.",
+      "source": "There are no messages yet.",
+      "candidates": {
+        "x": "Todavía no hay mensajes.",
+        "y": "Aún no hay ningún mensaje."
+      }
+    },
+    {
+      "id": "case-15",
+      "context": "Accessible name of a button in a choir rehearsal call. The microphone is on.",
+      "source": "Mute microphone",
+      "candidates": {
+        "x": "Micrófono silenciado",
+        "y": "Silenciar micrófono"
+      }
+    },
+    {
+      "id": "case-16",
+      "context": "Reminder on a library loan.",
+      "source": "You have 3 days left to return the book.",
+      "candidates": {
+        "x": "Te quedan 3 días para devolver el libro.",
+        "y": "Aún tienes 3 días para devolver el libro."
+      }
+    },
+    {
+      "id": "case-17",
+      "context": "Rule on a shared recipe page.",
+      "source": "Guests cannot edit the recipe unless the host allows it.",
+      "candidates": {
+        "x": "Los invitados no pueden editar la receta aunque el anfitrión lo permita.",
+        "y": "Los invitados solo pueden editar la receta si el anfitrión lo permite."
+      }
+    },
+    {
+      "id": "case-18",
+      "context": "Notice on a museum workshop page.",
+      "source": "The workshop has been canceled.",
+      "candidates": {
+        "x": "Se ha cancelado el taller.",
+        "y": "El taller ha sido cancelado."
+      }
+    },
+    {
+      "id": "case-19",
+      "context": "Instruction in a photo picker that accepts several photos.",
+      "source": "Choose the photos you want to delete.",
+      "candidates": {
+        "x": "Elige las fotos que quieres eliminar.",
+        "y": "Elige la foto que quieres eliminar."
+      }
+    },
+    {
+      "id": "case-20",
+      "context": "Text alternative for an image on a ferry page.",
+      "source": "Map of the route to the harbor",
+      "candidates": {
+        "x": "Mapa de la ruta hasta el puerto",
+        "y": "Mapa del recorrido hasta el puerto"
+      }
+    }
+  ]
+}
