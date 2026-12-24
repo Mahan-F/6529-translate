@@ -187,6 +187,7 @@ Select a language for sitewide messages or go straight to search or sharing.
 | [English (US)](catalogs/sitewide/en-US.json) `en-US` | [Search](catalogs/header-search/en-US.json) | [Artwork](catalogs/artwork-share/en-US.json) | [Page](catalogs/page-share/en-US.json) |
 | [English (UK)](catalogs/sitewide/en-GB.json) `en-GB` | [Search](catalogs/header-search/en-GB.json) | [Artwork](catalogs/artwork-share/en-GB.json) | [Page](catalogs/page-share/en-GB.json) |
 | [Português (Brasil)](catalogs/sitewide/pt-BR.json) `pt-BR` | [Search](catalogs/header-search/pt-BR.json) | [Artwork](catalogs/artwork-share/pt-BR.json) | [Page](catalogs/page-share/pt-BR.json) |
+| [Português (Portugal)](catalogs/sitewide/pt-PT.json) `pt-PT` | [Search](catalogs/header-search/pt-PT.json) | [Artwork](catalogs/artwork-share/pt-PT.json) | [Page](catalogs/page-share/pt-PT.json) |
 | [Español](catalogs/sitewide/es-ES.json) `es-ES` | [Search](catalogs/header-search/es-ES.json) | [Artwork](catalogs/artwork-share/es-ES.json) | [Page](catalogs/page-share/es-ES.json) |
 | [Français](catalogs/sitewide/fr-FR.json) `fr-FR` | [Search](catalogs/header-search/fr-FR.json) | [Artwork](catalogs/artwork-share/fr-FR.json) | [Page](catalogs/page-share/fr-FR.json) |
 | [Deutsch](catalogs/sitewide/de-DE.json) `de-DE` | [Search](catalogs/header-search/de-DE.json) | [Artwork](catalogs/artwork-share/de-DE.json) | [Page](catalogs/page-share/de-DE.json) |
