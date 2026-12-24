@@ -19,11 +19,11 @@ function parameterText(value) {
   return value.replaceAll("Safe{Wallet}", "");
 }
 
-function tokens(value) {
+export function tokens(value) {
   return [...parameterText(value).matchAll(/\{[A-Za-z][A-Za-z0-9_]*\}/g)].map(([v]) => v).sort();
 }
 
-const productNames = /(?<![A-Za-z])(?:Wave|Drop|TDH|NFT|NIC|REP|ETH|WETH|The Memes|Meme Lab|NextGen|ReMemes|6529 Stream|6529 AI|6529 Gradient|Network Nerd)(?=s?(?:[^A-Za-z]|$))/gu;
+export const productNames = /(?<![A-Za-z])(?:Wave|Drop|TDH|NFT|NIC|REP|ETH|WETH|The Memes|Meme Lab|NextGen|ReMemes|6529 Stream|6529 AI|6529 Gradient|Network Nerd)(?=s?(?:[^A-Za-z]|$))/gu;
 
 // A translation may reorder payments or put the symbol before the amount.
 // Compare complete pairs, including duplicates and named amounts.
