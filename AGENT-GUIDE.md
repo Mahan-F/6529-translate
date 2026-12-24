@@ -162,15 +162,16 @@ Run from the repository root with Node.js 22 or later. No install is needed.
 
 ```sh
 node tools/brief.mjs de-DE header-search
+node tools/brief.mjs de-DE sitewide --prefix chainIdentity.session.
 node tools/status.mjs
 node tools/catalog.mjs
 node --test
 git diff --check
 ```
 
-The first command shows an example brief. For sitewide work, use
-[the one-ID example](CONTRIBUTING.md#work-locally) to avoid loading the
-entire catalog into your agent. Validation checks structure. Understanding
+The first command shows an example brief. For sitewide work, pass
+[an ID prefix](CONTRIBUTING.md#work-locally) as in the second command to
+avoid loading the entire catalog into your agent. Validation checks structure. Understanding
 the intended action still requires review.
 
 Inspect the diff yourself. Follow [signoff and contribution terms](CONTRIBUTING.md#sign-your-work).
